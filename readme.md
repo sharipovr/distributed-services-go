@@ -1,5 +1,9 @@
 # Distributed Services in Go
 
+[![CI](https://github.com/sharipovr/distributed-services-go/actions/workflows/ci.yml/badge.svg)](https://github.com/sharipovr/distributed-services-go/actions/workflows/ci.yml)
+
+**Status:** step 1 is done: an append-only log store with tests (`WriteALogPackage/`). Protobuf, gRPC, observability and Kubernetes come next.
+
 This project is a hands-on journey to build production-style distributed services in Go. The goal is to explore how modern backend systems are designed, implemented, observed, and deployed using a contract-first approach with Protobuf and gRPC.
 
 ## What this project will cover
